@@ -1,0 +1,8 @@
+{
+  "name": "Air Ticketing & Travel Planner",
+  "description": "A comprehensive air ticketing, accommodation, and car rental system with real-time payment processing, AI dynamic pricing alerts, personalized recommendations, and interactive travel itineraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
